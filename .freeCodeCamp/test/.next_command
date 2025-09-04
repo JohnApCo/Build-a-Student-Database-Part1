@@ -79,3 +79,7 @@ git remote add origin git@github.com:JohnApCo/Build-a-Student-Database-Part1.git
 git push -u origin main
 pg_dump -cC --inserts -U freecodecamp students > students.sql
 git add .
+git commit -m "feat: add first rows in tables"
+git push
+echo insert_data.sh
+touch insert_data.sh
