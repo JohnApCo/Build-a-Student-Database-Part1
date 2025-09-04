@@ -73,3 +73,7 @@ psql -U postgres < students.sql
 psql -U postgres < universe.sql
 pg_dump -cC --inserts -U freecodecamp students > students.sql
 git add .
+git commit -m "feat: add tables"
+git branch -M main
+git remote add origin git@github.com:JohnApCo/Build-a-Student-Database-Part1.git
+git push -u origin main
