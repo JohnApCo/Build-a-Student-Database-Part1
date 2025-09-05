@@ -173,3 +173,4 @@ sudo service postgresql start
 psql -U freecodecamp -d postgres
 cp --help
 cp courses.csv courses_test.csv
+./insert_data.sh
